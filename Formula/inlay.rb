@@ -1,9 +1,9 @@
 class Inlay < Formula
   desc "Real macOS terminal that lives in your desktop"
   homepage "https://github.com/reecepbcups/inlay"
-  url "https://github.com/reecepbcups/inlay/releases/download/v0.1.0/Inlay-v0.1.0-macos-arm64.zip"
-  version "0.1.0"
-  sha256 "2ba0174fc4f32fc2f2a38c83517cc2dc94572f60e12a0c6e784a354e6e0a656e"
+  url "https://github.com/reecepbcups/inlay/releases/download/v1.0.1/Inlay-v1.0.1-macos-arm64.zip"
+  version "1.0.1"
+  sha256 "e8a5f00a72bde556025acd20dd6461bc04eee3eb344297e1bc5c55f34f66c9d6"
   license "MIT"
 
   depends_on arch: :arm64
